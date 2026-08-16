@@ -115,3 +115,78 @@ Skill Gap Analysis
 Personalized Learning Roadmap
       ↓
 Downloadable Analysis Report
+---
+
+## 🔧 Project Modules
+
+### 1. app.py
+
+This is the main Streamlit application.
+
+It:
+
+- Creates the web interface
+- Accepts resume uploads
+- Displays detected skills
+- Shows job recommendations
+- Displays skill gaps
+- Generates the learning roadmap
+- Provides the downloadable report
+
+### 2. resume_parser.py
+
+This module extracts readable text from uploaded PDF and DOCX resumes.
+
+### 3. skill_extractor.py
+
+This module detects technical skills from extracted resume text using the skill dictionary and regular-expression-based matching.
+
+### 4. job_matcher.py
+
+This module:
+
+- Loads job-role data
+- Compares resume skills with required skills
+- Calculates match percentages
+- Identifies missing skills
+- Sorts job roles based on match score
+
+### 5. data/skill_dictionary.csv
+
+Contains the technical skills used by the skill extraction system.
+
+### 6. data/job_roles.csv
+
+Contains job roles and their required skills.
+
+---
+
+## 🧰 Technologies Used
+
+- Python
+- Streamlit
+- Pandas
+- Regular Expressions
+- PDF/DOCX Text Extraction
+- CSV-based datasets
+- Git
+- GitHub
+
+---
+
+## 📁 Project Structure
+
+```text
+AI-Resume-Analyzer/
+│
+├── app.py
+├── resume_parser.py
+├── skill_extractor.py
+├── job_matcher.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+└── data/
+    ├── skill_dictionary.csv
+    └── job_roles.csv
