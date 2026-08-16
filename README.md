@@ -115,6 +115,8 @@ Skill Gap Analysis
 Personalized Learning Roadmap
       ↓
 Downloadable Analysis Report
+```
+
 ---
 
 ## 🔧 Project Modules
@@ -190,3 +192,178 @@ AI-Resume-Analyzer/
 └── data/
     ├── skill_dictionary.csv
     └── job_roles.csv
+```
+
+---
+
+## ⚙️ Installation
+
+### Step 1: Clone the repository
+
+```bash
+git clone https://github.com/AP24110012002/AI-Resume-Analyzer.git
+```
+
+### Step 2: Open the project folder
+
+```bash
+cd AI-Resume-Analyzer
+```
+
+### Step 3: Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### Step 4: Activate the virtual environment
+
+For Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### Step 5: Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## ▶️ How to Run
+
+Run the following command:
+
+```bash
+streamlit run app.py
+```
+
+The Streamlit application will open in the browser.
+
+---
+
+## 📊 Example Analysis
+
+For the tested resume, the system detected the following technical skills:
+
+- C
+- C++
+- CSS
+- Data Structures
+- DBMS
+- Git
+- GitHub
+- HTML
+- Java
+- JavaScript
+- OOP
+- Python
+- SQL
+
+### Best Recommended Role
+
+**Software Developer**
+
+### Best Match
+
+**100%**
+
+---
+
+## 🎯 Job Recommendation Results
+
+| Job Role | Match Score |
+|---|---:|
+| Software Developer | 100% |
+| Web Developer | 83.33% |
+| Machine Learning Engineer | 37.50% |
+| Data Analyst | 25% |
+| AI/ML Engineer | 25% |
+
+---
+
+## 🔍 Example Skill Gaps
+
+For the Web Developer role, the system identified:
+
+- REST API
+
+For the Machine Learning Engineer role, the system identified:
+
+- Machine Learning
+- NumPy
+- Pandas
+- scikit-learn
+- TensorFlow
+
+---
+
+## 🗺️ Learning Roadmap
+
+The system provides learning guidance for missing skills.
+
+For example:
+
+- **Machine Learning:** Learn supervised and unsupervised learning, model evaluation and basic algorithms.
+- **Pandas:** Practice loading, cleaning, filtering and analyzing datasets.
+- **NumPy:** Practice arrays, vectorized operations and numerical computations.
+- **scikit-learn:** Practice preprocessing, model training, evaluation and machine learning pipelines.
+
+---
+
+## 🧪 Testing
+
+The application was tested using PDF and DOCX resumes.
+
+| Test Case | Expected Result | Status |
+|---|---|---|
+| Open application | Application opens successfully | Pass |
+| Upload PDF | PDF is accepted | Pass |
+| Upload DOCX | DOCX is accepted | Pass |
+| Extract resume text | Text is extracted | Pass |
+| Detect skills | Skills are displayed | Pass |
+| Recommend job roles | Job roles and scores are displayed | Pass |
+| Identify skill gaps | Missing skills are displayed | Pass |
+| Generate roadmap | Learning guidance is displayed | Pass |
+| Download report | Analysis report is downloaded | Pass |
+
+---
+
+## 🔐 Limitations
+
+- Skill detection depends on the predefined skill dictionary.
+- Job recommendations are based on the predefined job-role dataset.
+- The current system uses keyword-based skill matching.
+- The job-role dataset can be expanded in future versions.
+
+---
+
+## 🔮 Future Scope
+
+The project can be improved by:
+
+- Adding more job roles and skills.
+- Improving semantic skill matching.
+- Integrating online job portals.
+- Recommending relevant learning courses.
+- Adding more detailed resume scoring.
+- Deploying the application online.
+- Expanding the job-role dataset.
+
+---
+
+## 👩‍💻 Author
+
+**Nazma Shaik**
+
+B.Tech – Computer Science Engineering (AIML)
+
+SRM University-AP
+
+---
+
+## 📌 Project Repository
+
+https://github.com/AP24110012002/AI-Resume-Analyzer
